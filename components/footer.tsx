@@ -18,6 +18,14 @@ export function Footer() {
           </div>
           <div className="flex space-x-4">
             <Link
+              href="https://portafolio.drcv.work/"
+              className="text-sm text-muted-foreground hover:text-accent-500 transition-colors font-mono"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              portafolio.drcv.work
+            </Link>
+            <Link
               href="https://github.com/drcvmx"
               className="text-muted-foreground hover:text-accent-500 transition-colors group"
               target="_blank"

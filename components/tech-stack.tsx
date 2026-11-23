@@ -33,7 +33,6 @@ const AI_TOOLS: TechItem[] = [
   { name: "Ollama", icon: "skills_webp/ollama.png", color: "text-accent-500" },
   { name: "Lovable", icon: "skills_webp/lovable.png", color: "text-neon-purple" },
   { name: "v0", icon: "skills_webp/v0.png", color: "text-accent-500", invert: true },
-  { name: "Vercel", icon: "skills_webp/vercel.png", color: "text-accent-500", invert: true },
 ]
 
 /* ------------------------------------------------------------------ */
@@ -131,8 +130,8 @@ export function TechStack() {
       />
       <CarouselCard
         items={AI_TOOLS}
-        title="IA COMO MULTIPLICADOR DE FUERZA"
-        subtitle="No solo uso IA para programar si no para construir, crear y prototipar"
+        title="AI TOOLING"
+        subtitle="Yo diseño la arquitectura; la IA acelera la ejecución."
       />
     </div>
   )
