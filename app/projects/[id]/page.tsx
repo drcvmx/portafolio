@@ -226,12 +226,12 @@ export default function ProjectPage() {
         "/project_webp/puntodeventa/1.png",
         "/project_webp/puntodeventa/2.png",
       ],
-      technologies: ["Node.js", "TypeScript", "NestJS 11", "REST API", "PostgreSQL", "TypeORM", "JWT", "Openpay", "Groq", "WhatsApp Web", "Puppeteer", "Jest"],
-      category: "backend",
+      technologies: ["Next.js", "React", "TypeScript", "NestJS", "PostgreSQL", "TypeORM", "Docker Compose", "Groq (Qwen)"],
+      category: "fullstack",
       selfTaught: true,
       github: "https://github.com/drcvmx/punto-venta-drcv-backend",
       demo: "#",
-      production: "#",
+      production: "https://store.drcv.work",
     },
   }
 

@@ -35,6 +35,14 @@ export default function ProjectsPage() {
       category: "frontend",
     },
     {
+      id: "puntodeventa",
+      title: "Punto de Venta DRCV Backend",
+      description: t("projects.puntodeventa.desc"),
+      image: "project_webp/store/03.png",
+      technologies: ["Next.js", "React", "TypeScript", "NestJS", "PostgreSQL", "TypeORM", "Docker Compose", "Groq (Qwen)"],
+      category: "fullstack",
+    },
+    {
       id: "battlekart",
       title: "Go-Kart Zen Loyalty",
       description: t("projects.battlekart.desc"),
@@ -97,14 +105,6 @@ export default function ProjectsPage() {
       image: "project_webp/crimen/crimen4.webp",
       technologies: ["Next.js 14", "TypeScript", "Express", "Oracle 19c", "JWT", "OCI"],
       category: "fullstack",
-    },
-    {
-      id: "puntodeventa",
-      title: "Punto de Venta DRCV Backend",
-      description: t("projects.puntodeventa.desc"),
-      image: "project_webp/store/03.png",
-      technologies: ["NestJS 11", "TypeScript", "PostgreSQL", "TypeORM", "Openpay", "JWT"],
-      category: "backend",
     },
     // ── PROYECTOS PERSONALES / ECOSISTEMA DRCV ───────────────────────
     {

@@ -135,7 +135,7 @@ const translations = {
 
     "projects.seprytec.desc": "Modern website for a private security company.",
     "projects.delincuencia.desc": "Full-stack penitentiary management system with Next.js, Express, Oracle Database, JWT authentication, role-based permissions, and an Oracle Cloud deployment architecture.",
-    "projects.puntodeventa.desc": "Modular multi-tenant POS backend built with NestJS and PostgreSQL, supporting catalogs, inventory, orders, payments, restaurant operations, chatbot integrations, and WhatsApp tickets.",
+    "projects.puntodeventa.desc": "Multi-tenant point-of-sale platform for businesses, with an AI assistant that looks up products, prices, and stock, recommends options, and helps fill the cart.",
     "projects.radarFiscalPreventivo.desc": "Web application for analyzing CFDI 3.3/4.0 XML invoices, checking their status with Mexico's SAT, and searching RFCs against imported 69-B EFOS records. Includes idempotent list processing and concurrency controls to protect SAT queries.",
 
     "projects.greekos.desc": "Cinematic editorial landing page for a premium Mediterranean Greek frozen yogurt brand with 6 locations across Mexico.",
@@ -275,7 +275,7 @@ const translations = {
 
     "projects.seprytec.desc": "Sitio web moderno para una empresa de seguridad privada.",
     "projects.delincuencia.desc": "Sistema full-stack de gestión penitenciaria con Next.js, Express, Oracle Database, autenticación JWT, permisos por roles y arquitectura de despliegue en Oracle Cloud.",
-    "projects.puntodeventa.desc": "Backend modular multi-tenant para un punto de venta con NestJS y PostgreSQL, con catálogo, inventario, pedidos, pagos, operaciones de restaurante, chatbot y tickets por WhatsApp.",
+    "projects.puntodeventa.desc": "Plataforma de punto de venta multitenant con tiendas para distintos negocios y un asistente de IA que consulta productos, precios y existencias, recomienda opciones y ayuda a llenar el carrito.",
     "projects.radarFiscalPreventivo.desc": "Aplicación web para analizar XML CFDI 3.3/4.0, consultar su estado ante el SAT y buscar RFC en el historial 69-B EFOS importado. Incluye procesamiento idempotente de listas y controles de concurrencia para proteger las consultas al SAT.",
 
     "projects.greekos.desc": "Landing page editorial cinematográfica para una marca premium de yogurt helado griego mediterráneo con 6 ubicaciones en México.",
