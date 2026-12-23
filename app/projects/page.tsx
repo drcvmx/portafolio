@@ -11,12 +11,20 @@ export default function ProjectsPage() {
   const projects = [
     // ── EXPERIENCIA REAL / CLIENTES ──────────────────────────────────
     {
+      id: "radar-fiscal-preventivo",
+      title: "Radar Fiscal Preventivo",
+      description: t("projects.radarFiscalPreventivo.desc"),
+      image: "/project_webp/radar_iamge/radar1.png",
+      technologies: ["Java 25", "Spring Boot", "PostgreSQL", "Flyway", "Kafka", "Transactional Outbox", "Next.js", "React", "TypeScript", "Docker Compose"],
+      category: "fullstack",
+    },
+    {
       id: "jrl_mexico",
       title: "JRL México",
       description: t("projects.jrlMexico.desc"),
       image: "project_webp/jrl/jrl1.png",
       technologies: ["React 18", "TypeScript", "Supabase", "Shopify API", "Zustand", "TanStack Query", "Framer Motion", "Deno Edge Functions"],
-      category: "ecommerce",
+      category: "fullstack",
     },
     {
       id: "greekos",
@@ -24,7 +32,7 @@ export default function ProjectsPage() {
       description: t("projects.greekos.desc"),
       image: "project_webp/greekos/greekos1.png",
       technologies: ["React 18", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui", "React Router", "React Hook Form", "Zod"],
-      category: "corporate",
+      category: "frontend",
     },
     {
       id: "battlekart",
@@ -32,7 +40,7 @@ export default function ProjectsPage() {
       description: t("projects.battlekart.desc"),
       image: "project_webp/battlekart/bk7.png",
       technologies: ["React", "TypeScript", "Tailwind CSS", "Supabase"],
-      category: "backend",
+      category: "fullstack",
     },
     {
       id: "probin",
@@ -40,7 +48,7 @@ export default function ProjectsPage() {
       description: t("projects.probin.desc"),
       image: "project_webp/probin/probin1.png",
       technologies: ["React", "TypeScript", "Tailwind CSS", "Supabase"],
-      category: "erp",
+      category: "frontend",
     },
     {
       id: "winpot",
@@ -48,7 +56,7 @@ export default function ProjectsPage() {
       description: t("projects.winpot.desc"),
       image: "project_webp/winpot/winpot1.png",
       technologies: ["React", "TypeScript", "Tailwind CSS", "Supabase"],
-      category: "erp",
+      category: "frontend",
     },
     {
       id: "green_alchemy_sgl",
@@ -56,7 +64,7 @@ export default function ProjectsPage() {
       description: t("projects.greenAlchemy.desc"),
       image: "project_webp/greensystem/green1.png",
       technologies: ["React", "TypeScript", "Vite", "Supabase"],
-      category: "erp",
+      category: "fullstack",
     },
     {
       id: "catalogo",
@@ -64,7 +72,7 @@ export default function ProjectsPage() {
       description: t("projects.catalogo.desc"),
       image: "project_webp/catalogo/catalogo1.png",
       technologies: ["React", "TypeScript", "Vite", "Supabase"],
-      category: "backend",
+      category: "fullstack",
     },
     {
       id: "one_soul",
@@ -72,7 +80,7 @@ export default function ProjectsPage() {
       description: t("projects.one.desc"),
       image: "project_webp/one/one1.png",
       technologies: ["React", "TypeScript", "Vite", "Supabase"],
-      category: "corporate",
+      category: "frontend",
     },
     {
       id: "balazhi",
@@ -80,7 +88,7 @@ export default function ProjectsPage() {
       description: t("projects.balazhi.desc"),
       image: "project_webp/balazhi/balazhi1.png",
       technologies: ["React", "TypeScript", "Vite", "Tailwind CSS"],
-      category: "corporate",
+      category: "frontend",
     },
     {
       id: "delincuencia",
@@ -88,7 +96,7 @@ export default function ProjectsPage() {
       description: t("projects.delincuencia.desc"),
       image: "project_webp/crimen/crimen4.webp",
       technologies: ["Next.js 14", "TypeScript", "Express", "Oracle 19c", "JWT", "OCI"],
-      category: "backend",
+      category: "fullstack",
     },
     {
       id: "puntodeventa",
@@ -111,11 +119,9 @@ export default function ProjectsPage() {
 
   const categories = [
     { id: "all", name: t("projects.allProjects") },
-    { id: "ai", name: t("projects.categoryAI") },
-    { id: "erp", name: t("projects.categoryERP") },
-    { id: "ecommerce", name: t("projects.categoryEcommerce") },
-    { id: "corporate", name: t("projects.categoryCorporate") },
     { id: "backend", name: t("projects.categoryBackend") },
+    { id: "frontend", name: t("projects.categoryFrontend") },
+    { id: "fullstack", name: t("projects.categoryFullstack") },
   ]
 
   const filteredProjects =

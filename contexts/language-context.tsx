@@ -28,15 +28,17 @@ const translations = {
     "home.featuredProjects": "Featured Projects",
     "home.viewAll": "View all",
     "home.technologies": "Technologies",
+    "techStack.frontend": "Frontend",
+    "techStack.backend": "Backend",
+    "techStack.data": "Data",
+    "techStack.tools": "Development Tools",
 
     // Projects page
     "projects.title": "Displaying projects directory. Select category to filter results.",
     "projects.allProjects": "All Projects",
-    "projects.categoryAI": "AI & Data",
-    "projects.categoryERP": "ERPs & Internal Systems",
-    "projects.categoryEcommerce": "Industrial E-Commerce",
-    "projects.categoryCorporate": "Corporate Presence",
     "projects.categoryBackend": "Backend",
+    "projects.categoryFrontend": "Frontend",
+    "projects.categoryFullstack": "Fullstack",
     "projects.selfTaughtBadge": "Self-taught // Learning project in progress",
     "projects.webDevelopment": "Web Development",
     "projects.aiMachineLearning": "AI & Machine Learning",
@@ -134,6 +136,7 @@ const translations = {
     "projects.seprytec.desc": "Modern website for a private security company.",
     "projects.delincuencia.desc": "Full-stack penitentiary management system with Next.js, Express, Oracle Database, JWT authentication, role-based permissions, and an Oracle Cloud deployment architecture.",
     "projects.puntodeventa.desc": "Modular multi-tenant POS backend built with NestJS and PostgreSQL, supporting catalogs, inventory, orders, payments, restaurant operations, chatbot integrations, and WhatsApp tickets.",
+    "projects.radarFiscalPreventivo.desc": "Web application for analyzing CFDI 3.3/4.0 XML invoices, checking their status with Mexico's SAT, and searching RFCs against imported 69-B EFOS records. Includes idempotent list processing and concurrency controls to protect SAT queries.",
 
     "projects.greekos.desc": "Cinematic editorial landing page for a premium Mediterranean Greek frozen yogurt brand with 6 locations across Mexico.",
 
@@ -165,15 +168,17 @@ const translations = {
     "home.featuredProjects": "Proyectos Destacados",
     "home.viewAll": "Ver todos",
     "home.technologies": "Tecnologías",
+    "techStack.frontend": "Frontend",
+    "techStack.backend": "Backend",
+    "techStack.data": "Datos",
+    "techStack.tools": "Herramientas de desarrollo",
 
     // Projects page
     "projects.title": "Mostrando directorio de proyectos. Selecciona categoría para filtrar resultados.",
     "projects.allProjects": "Todos los Proyectos",
-    "projects.categoryAI": "IA & Datos",
-    "projects.categoryERP": "ERPs & Sistemas Internos",
-    "projects.categoryEcommerce": "E-Commerce Industrial",
-    "projects.categoryCorporate": "Presencia Corporativa",
     "projects.categoryBackend": "Backend",
+    "projects.categoryFrontend": "Frontend",
+    "projects.categoryFullstack": "Fullstack",
     "projects.selfTaughtBadge": "Autodidacta // Proyecto de aprendizaje en evolución",
     "projects.webDevelopment": "Desarrollo Web",
     "projects.aiMachineLearning": "IA y Aprendizaje Automático",
@@ -271,6 +276,7 @@ const translations = {
     "projects.seprytec.desc": "Sitio web moderno para una empresa de seguridad privada.",
     "projects.delincuencia.desc": "Sistema full-stack de gestión penitenciaria con Next.js, Express, Oracle Database, autenticación JWT, permisos por roles y arquitectura de despliegue en Oracle Cloud.",
     "projects.puntodeventa.desc": "Backend modular multi-tenant para un punto de venta con NestJS y PostgreSQL, con catálogo, inventario, pedidos, pagos, operaciones de restaurante, chatbot y tickets por WhatsApp.",
+    "projects.radarFiscalPreventivo.desc": "Aplicación web para analizar XML CFDI 3.3/4.0, consultar su estado ante el SAT y buscar RFC en el historial 69-B EFOS importado. Incluye procesamiento idempotente de listas y controles de concurrencia para proteger las consultas al SAT.",
 
     "projects.greekos.desc": "Landing page editorial cinematográfica para una marca premium de yogurt helado griego mediterráneo con 6 ubicaciones en México.",
 
